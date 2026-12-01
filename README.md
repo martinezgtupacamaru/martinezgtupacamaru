@@ -1,17 +1,18 @@
 # Guillermo Efrain Martínez Villar
 
-**Quantitative Finance · Mathematics · Machine Learning · Computational Neuroscience**
+**Computational Medicine · Biostatistics · Mathematics · Machine Learning **
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/guillermo-efrain-martinez-villar-013702258)
 [![Email](https://img.shields.io/badge/Email-Contact-555?logo=gmail&logoColor=white)](mailto:Guillermo.martinez.villar@umontreal.ca)
 
-📍 **Barcelona, Spain** · 🇨🇦 **Canadian citizen** · **Open to quantitative research and trading-related opportunities**
+📍 **Barcelona, Spain** · 🇨🇦 **Canadian citizen** · **Working Visa in Spain**
 
 ## About me
 
-I'm a researcher with experience in **computational neuroscience, statistical inference, time-series analysis and machine learning**, now pursuing graduate studies in **mathematical finance** at the Universitat Autònoma de Barcelona. My interests include quantitative research, derivatives pricing, stochastic modelling, financial forecasting, and rigorous out-of-sample model evaluation.
-
-My research has involved high-density EEG, fMRI time series, nonlinear predictive models, permutation-based statistical complexity, and uncertainty quantification. I aim to bring the same research discipline to financial modelling: **clear assumptions, reproducible code, rigorous validation and transparent limitations**.
+I am a graduate scholar with experience in **computational medicine, biostatistics, mathematics and machine learning** with a master’s degree in **computational medicine** and bachelor of science with double major in **mathematics** and **psychology** from Université de Montréal. 
+In my first-author study on obstructive sleep apnea, I used **R** to test whether apnea severity was associated with altered resting-state fMRI connectivity, using covariate-adjusted general linear models, cluster-level inference and false discovery rate correction.
+For my master’s research, I built decision-tree classifiers in **Python** to test whether regional EEG entropy and complexity could predict recovery of consciousness after severe brain injury. I evaluated the models using repeated stratified cross-validation, permutation tests and bootstrap confidence intervals.
+I aim to bring the same research discipline to statistical programming in drug development: **clear analysis rules, reproducible code, rigorous quality checks and results that can be traced back to the source data**.
 
 ## Selected projects
 
@@ -30,18 +31,15 @@ My research has involved high-density EEG, fMRI time series, nonlinear predictiv
 
 | Dates | Degree | Institution |
 | --- | --- | --- |
-| **2026–2028** | **Master's in Mathematics for Financial Instruments** · Expected January 2028 | Universitat Autònoma de Barcelona |
 | **2023–2026** | Major in Mathematics · **GPA 3.70/4.30** | Université de Montréal |
-| **2022–2025** | Master's in Computational Medicine · **GPA 4.14/4.30** | Université de Montréal |
+| **2022–2025** | Master's in Clinical Sciences (Computational Medicine) · **GPA 4.14/4.30** | Université de Montréal |
 | **2019–2022** | BSc (Honours), Psychology · **GPA 4.26/4.30** | Université de Montréal |
 
-**Relevant mathematical finance coursework:** stochastic calculus (Brownian motion, martingales, SDEs, Lévy processes), financial time series (SARIMA, GARCH), statistics and econometrics, Monte Carlo and numerical methods, derivatives pricing, portfolio optimization and risk management.
-
-**Additional mathematical training:** graduate measure theory, stochastic processes, probability, random walks, differential topology, linear algebra and mathematical statistics.
+**Relevant coursework:** Linear and logistic regressions, and ANOVA, computational medicine, data science, quantitative methods with R, mathematical statistics and measure theory. 
 
 ## Research experience
 
-**Graduate Researcher — Computational Neuroscience (2022–2025)**  
+**Graduate Researcher — Computational Medicine (2022–2026)**  
 *Center for Advanced Research in Sleep Medicine · Supervisor: Catherine Duclos*
 
 - Extracted permutation entropy and statistical complexity from high-density EEG time series.
@@ -57,9 +55,8 @@ My research has involved high-density EEG, fMRI time series, nonlinear predictiv
 
 ## Technical skills
 
-**Programming:** Python · R  
+**Programming:** Python · R  · SAS  
 **Scientific computing and ML:** NumPy · pandas · SciPy · scikit-learn · XGBoost · PyTorch · MNE-Python · NeuroKit2 · ordpy · Jupyter  
-**Quantitative methods:** stochastic processes · statistical inference · time-series modelling · regression · Monte Carlo simulation · derivatives valuation · numerical optimization · cross-validation · permutation tests · bootstrap confidence intervals · probability calibration
 
 ## Selected publications
 
@@ -72,5 +69,3 @@ My research has involved high-density EEG, fMRI time series, nonlinear predictiv
 ---
 
 **Contact:** [LinkedIn](https://www.linkedin.com/in/guillermo-efrain-martinez-villar-013702258) · [Email](mailto:Guillermo.martinez.villar@umontreal.ca)
-
-*Ready to pursue new venues.*
