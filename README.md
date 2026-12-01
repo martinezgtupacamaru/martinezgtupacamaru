@@ -1,6 +1,6 @@
 # Guillermo Efrain Martínez Villar
 
-**Computational Medicine · Biostatistics · Mathematics · Machine Learning **
+**Clinical Sciences (Computational Medicine) · Biostatistics · Mathematics · Machine Learning **
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/guillermo-efrain-martinez-villar-013702258)
 [![Email](https://img.shields.io/badge/Email-Contact-555?logo=gmail&logoColor=white)](mailto:Guillermo.martinez.villar@umontreal.ca)
